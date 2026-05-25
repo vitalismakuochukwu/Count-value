@@ -1,0 +1,12 @@
+ <!-- * How to run the project -->
+ Created a Folder and i created or added three files:index.js,index.htmland style.css.
+ I linked my style.css and my index.js inside my index.html file.
+ To view it in my web browser,i will click on  my live server
+   <!-- * Challenges faced -->
+   Datatype handling with local storage.
+   CreatING reference to the htrml element so that javascript can interact with it.
+   
+   How i resolved it:
+
+   * What you would improve if you had more time
+   If more time is giving to me i would have integrate dark mode toggle and custom threshold that will allow the user to set limits by them selves
